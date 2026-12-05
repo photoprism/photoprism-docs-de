@@ -50,7 +50,7 @@ docker compose exec photoprism photoprism show scopes
 Anschließend kannst du einen oder mehrere dieser Namen an `photoprism auth add` oder `photoprism clients add` übergeben, je nachdem, ob du ein App-Passwort, ein Access-Token oder OAuth2-Client-Zugangsdaten benötigst.
 
 !!! note ""
-    Clients, die sich mit App-Passwörtern authentifizieren, können weder das Kontopasswort ändern noch Benutzerkonten verwalten, selbst wenn du alle Berechtigungen angibst oder mit `"*"` alle erlaubst.
+    Clients, die sich mit App-Passwörtern authentifizieren, können grundsätzlich weder das Kontopasswort ändern noch Benutzerkonten verwalten, selbst wenn du alle Berechtigungen angibst oder mit `"*"` alle erlaubst. Diese Einschränkungen sollen versehentliche Änderungen verhindern, zum Beispiel dass eine App dich aus deinem Konto aussperrt. Es ist dennoch weder sicher noch empfehlenswert, nicht vertrauenswürdigen Apps vollen Zugriff zu gewähren, und du solltest nur die Berechtigungen erlauben, die eine App tatsächlich benötigt.
 
 ## Access-Token
 
