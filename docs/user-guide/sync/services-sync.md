@@ -24,6 +24,7 @@ In den [Einstellungen > Dienste](../settings/sync.md) kannst du deine PhotoPrism
 * *Dateien hochladen* - alle Dateien (auch als privat markierte oder archivierte), die auf deinem Dienst noch nicht existieren, werden regelmäßig hochgeladen
 * *Namen beibehalten* - Dateinamen werden beibehalten
 * *RAWs und Videos kopieren* - Neben JPEGs werden auch RAW Dateien und Videos synchronisiert
+* *YAML-Sidecar-Dateien synchronisieren* - Die YAML-Sidecar-Dateien mit den Metadaten deiner Bilder werden hoch- und heruntergeladen. Die Option ist standardmäßig aktiviert; lehnt der entfernte Server YAML-Dateien ab, andere Dateien aber nicht, deaktiviert PhotoPrism sie für diesen Dienst und protokolliert eine Warnung (siehe [Einstellungen > Dienste](../settings/sync.md)).
 
 ### Fehlersuche bei langsamen oder Depth-limitierten Servern ###
 
