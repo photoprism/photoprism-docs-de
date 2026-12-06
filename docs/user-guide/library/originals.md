@@ -48,7 +48,7 @@ Du kannst die Sicherheitsverzögerung über die Konfigurationsoption [PHOTOPRISM
 
 ## Schwellwert freier Speicherplatz ##
 
-Damit sich das *storage*-Volume nicht vollständig füllt – was den Betrieb unterbrechen und zu Fehlern oder Datenverlust führen kann – kann PhotoPrism das Indexieren, [Importieren](import.md) und [Hochladen](upload.md) pausieren, sobald der freie Speicherplatz unter einen konfigurierten Schwellwert fällt.
+Damit sich das *storage*-Volume nicht vollständig füllt – was den Betrieb unterbrechen und zu Fehlern oder Datenverlust führen kann – kann PhotoPrism das Indexieren, [Importieren](import.md) und [Hochladen](upload.md) pausieren, sobald der freie Speicherplatz unter einen konfigurierten Schwellwert fällt. Dieselbe Prüfung gilt auch für Uploads per [WebDAV](../sync/webdav.md), ZIP-Downloads, Profilbilder, das Erstellen von Vorschaubildern und das Transkodieren von Videos.
 
 Diese Prüfung ist **standardmäßig deaktiviert**, da die zugrundeliegende Abfrage auf manchen Dateisystemen den freien Speicherplatz nicht zuverlässig ermitteln kann – zum Beispiel bei Netzwerkfreigaben, FUSE-Schichten und Container-Overlays – wo ein falsch gemeldeter niedriger Wert Schreibvorgänge fälschlich blockieren würde. Ein [mit `PHOTOPRISM_FILES_QUOTA` konfiguriertes Speicherlimit](https://docs.photoprism.app/getting-started/config-options/#storage) wird davon unabhängig weiterhin durchgesetzt.
 
@@ -58,7 +58,7 @@ Um die Prüfung zu aktivieren, setze die Konfigurationsoption [`PHOTOPRISM_STORA
 - Ein Wert zwischen `1` und `99` aktiviert die Prüfung mit diesem Prozentsatz.
 - `0` oder ein Wert ab `100` verwendet den eingebauten Standard von **1 % der Gesamtkapazität**.
 
-Ist die Prüfung aktiv, gilt zusätzlich eine absolute Untergrenze von **100 MB** freiem Speicherplatz – maßgeblich ist, welcher Schwellwert zuerst erreicht wird. Es wird dann eine Warnung in die Logs geschrieben und der betroffene Vorgang übersprungen, bis wieder genügend Platz verfügbar ist; die Prüfung wird automatisch erneut ausgewertet, sobald Speicherplatz frei wird.
+Ist die Prüfung aktiv, gilt zusätzlich eine absolute Untergrenze von **100 MB** freiem Speicherplatz – maßgeblich ist, welcher Schwellwert zuerst erreicht wird. Es wird dann eine Warnung in die Logs geschrieben und der betroffene Vorgang übersprungen, bis wieder genügend Platz verfügbar ist; die Prüfung wird automatisch erneut ausgewertet, sobald Speicherplatz frei wird. Da der gemessene freie Speicherplatz einige Minuten zwischengespeichert wird, sollte der Schwellwert genug Platz für die Daten lassen, die in dieser Zeit geschrieben werden können.
 
 !!! warning ""
     Aus Sicherheitsgründen kann dieser Schwellwert nur von Server-Administratoren über die Konfiguration geändert werden und ist bewusst nicht in den App-Einstellungen verfügbar. Wir empfehlen, die Prüfung auf Dateisystemen zu aktivieren, auf denen sich der freie Speicherplatz zuverlässig auslesen lässt, da eine volle Festplatte den Betrieb unterbrechen und zu Datenverlust führen kann.
