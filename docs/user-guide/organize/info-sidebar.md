@@ -24,6 +24,8 @@ Die Seitenleiste enthält die am häufigsten verwendeten Metadatenfelder sowie z
 
 Ein Klick auf einen Chip öffnet das passende Album oder die Suchergebnisse in einem neuen Tab, sodass du die Sammlung durchsuchen kannst, ohne den Kontext zu verlieren.
 
+Webadressen in Bildunterschriften werden zu anklickbaren Links. Sie werden ohne ihren Query-String angezeigt und verlinkt, also ohne den Teil ab `?`, damit keine Tracking-Parameter enthalten sind. Links, die darauf angewiesen sind, zum Beispiel ein YouTube-Videolink, öffnen daher stattdessen die allgemeine Seite der Website.
+
 ## Metadaten bearbeiten
 
 Klicke auf ein Metadatenfeld wie *Bildunterschrift*, um es zu bearbeiten. Einige Felder lassen sich direkt an Ort und Stelle bearbeiten, andere öffnen einen Dialog.
