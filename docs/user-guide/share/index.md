@@ -61,3 +61,6 @@ Dann
 4. Klicke :material-delete:
 
      ![Screenshot](img/share-delete-2-2503-german.jpg)
+
+!!! info ""
+    Ein gelöschter Link kann nicht mehr verwendet werden, um die freigegebenen Inhalte zu öffnen. Sitzungen, die Besucher bereits gestartet haben, werden dadurch nicht beendet, da eine Sitzung weitere Alben umfassen kann, die noch freigegeben sind. Diese Sitzungen laufen gemäß den [Sitzungseinstellungen](https://docs.photoprism.app/getting-started/config-options/#authentication) ab, und Besucher können sie jederzeit durch Klicken auf :material-power: beenden. Admins können aktive Sitzungen außerdem in [PhotoPrism® Plus](https://www.photoprism.app/editions/#compare) und Pro unter [*Einstellungen > Benutzer > Sessions*](../users/index.md#sitzungen-verwalten) anzeigen und löschen, oder in allen Editionen mit dem Befehl [`photoprism auth`](../users/cli.md#sessions-verwalten).
