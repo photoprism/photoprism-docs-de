@@ -16,7 +16,7 @@ Die Kompatibilität unserer PWA wurde mit Apple Safari und Google Chrome geteste
 === "iOS/Safari"
 
     1. Öffne PhotoPrism im Browser deines Geräts (auf iOS, in Safari)
-    2. Klicke :material-export-variant:
+    2. Klicke :material-export-variant: (ab iOS 26 musst du eventuell zuerst das Menü neben der Adressleiste öffnen und auf *Teilen* tippen)
 
         ![Screenshot](img/ios-1.jpg){: style="width:35%" class="shadow"}
 
@@ -24,7 +24,7 @@ Die Kompatibilität unserer PWA wurde mit Apple Safari und Google Chrome geteste
 
         ![Screenshot](img/ios-2.jpg){: style="width:35%" class="shadow"}
 
-    4. Wähle einen Namen und klicke *Add*
+    4. Wähle einen Namen und klicke *Add* (lasse ab iOS 26 *Als Web-App öffnen* aktiviert, da das Symbol PhotoPrism sonst im Browser öffnet)
 
         ![Screenshot](img/ios-3.jpg){: style="width:35%" class="shadow"}
 
