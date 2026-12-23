@@ -8,7 +8,7 @@ Ein Backup von PhotoPrism sollte mindestens die Dateien in [deinem *originals* O
 
 ## Automatische Backups
 
-Standardmäßig erstellt PhotoPrism ab Version [PhotoPrism 240523-923ee0cf7](https://docs.photoprism.app/release-notes/#may-23-2024) automatisch tägliche Datenbanksicherungen für dich, wobei bis zu 3 Backups aufbewahrt werden. Der Zeitplan, die Art der Backups und die Anzahl der aufzubewahrenden Backups können in der [Konfiguration geändert werden](https://docs.photoprism.app/getting-started/config-options/#backup).
+Standardmäßig erstellt PhotoPrism ab Version [PhotoPrism 240523-923ee0cf7](https://docs.photoprism.app/release-notes/#may-23-2024) automatisch tägliche Datenbanksicherungen für dich. Aufbewahrt werden die 7 neuesten Backups, das jeweils neueste Backup der letzten 7 Tage mit Backups und alle Backups des aktuellsten Tages. Backups früherer Tage werden komprimiert. Der Zeitplan, die Art der Backups und die Anzahl der aufzubewahrenden Backups können in der [Konfiguration geändert werden](https://docs.photoprism.app/getting-started/config-options/#backup).
 
 Wir empfehlen, dass du manuell eine vollständige Sicherung aller Dateien erstellst, einschließlich deiner Konfiguration und Indexdatenbank, bevor du eine [Servermigration](#mariadb-server-migration) startest oder andere größere Änderungen vornimmst.
 
@@ -25,7 +25,7 @@ Wenn du Podman auf einer Red Hat-kompatiblen Linux-Distribution verwendest:
 podman-compose exec photoprism photoprism backup -i -f
 ```
 
-Standardmäßig wird ein Backup in einem treiberspezifischen Unterordner erstellt, also z.B. in `storage/backup/mysql/[JJJJ-MM-TT].sql` oder `storage/backup/sqlite/[JJJJ-MM-TT].sql`. Lass das `-f` Flag weg, wenn du keine bestehende Datei gleichen Namens überschreiben willst. Ein benutzerdefinierter Backup-Basis-Ordner kann mit [`PHOTOPRISM_BACKUP_PATH`](https://docs.photoprism.app/getting-started/config-options/#backup) konfiguriert werden.
+Standardmäßig wird ein Backup in einem treiberspezifischen Unterordner erstellt, also z.B. in `storage/backup/mysql/[JJJJ-MM-TT_hhmmss].sql` oder `storage/backup/sqlite3/[JJJJ-MM-TT_hhmmss].sql`. Lass das `-f` Flag weg, wenn du keine bestehende Datei gleichen Namens überschreiben willst. Ein benutzerdefinierter Backup-Basis-Ordner kann mit [`PHOTOPRISM_BACKUP_PATH`](https://docs.photoprism.app/getting-started/config-options/#backup) konfiguriert werden.
 
 Alternative Möglichkeiten zur Erstellung von SQL-Dumps aus SQLite findest du in unserer [erweiterten Backup-Anleitung](https://docs.photoprism.app/getting-started/advanced/backups/#sqlite-backups).
 
