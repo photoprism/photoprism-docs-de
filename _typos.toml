@@ -22,10 +22,6 @@ THM = "THM"
 pn = "pn"     # .pn (Portable Network Graphics variant), and the "PN" in "PNGs"
 PN = "PN"
 
-# German words that collide with English ones.
-Dezember = "Dezember"
-Tages = "Tages"
-
 # Parts of build version strings, commit hashes, and IDs used as examples.
 ba = "ba"     # e.g. build 210208-9e10ba69
 dbe = "dbe"   # e.g. build 260520-12dbe82d3
@@ -149,3 +145,5 @@ Variablen = "Variablen"
 Variante = "Variante"
 Vektor = "Vektor"
 vor = "vor"
+Dezember = "Dezember"
+Tages = "Tages"
