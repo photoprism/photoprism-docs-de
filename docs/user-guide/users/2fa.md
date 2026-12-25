@@ -66,3 +66,5 @@ Wenn 2FA für dein Konto aktiviert wurde, kannst du es deaktivieren, indem du zu
     ```bash
     photoprism users mod --disable-2fa [username]
     ```
+
+Die Zwei-Faktor-Authentifizierung bleibt aktiviert, wenn ein Konto gesperrt und später wieder freigegeben wird, zum Beispiel indem der Authentifizierungsanbieter auf `none` und danach wieder auf `local` gesetzt wird. Wurde 2FA deaktiviert, muss sie erneut [eingerichtet](#einrichtung) werden, bevor sie wieder verwendet werden kann.
