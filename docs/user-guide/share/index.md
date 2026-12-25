@@ -50,6 +50,9 @@ Dann
 !!!tip ""
     Du kannst zusätzliche Links mit unterschiedlichen Codes und Ablaufdaten erstellen, indem du auf :material-link-plus: klickst
 
+!!! info "Ablaufdatum"
+    Das Ablaufdatum bestimmt, wie lange ein Link zum Öffnen der freigegebenen Inhalte verwendet werden kann, und nicht, wie lange die damit gestarteten Sitzungen gültig sind. Wie beim [Löschen eines Links](#freigabelink-loschen) werden Sitzungen, die Besucher bereits gestartet haben, durch das Ablaufen nicht beendet, wobei der Zugriff auf die freigegebenen Inhalte schon vor der Sitzung enden kann.
+
 ## Freigabelink löschen ##
 
 1. Gehe zu *Alben*
