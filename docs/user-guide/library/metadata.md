@@ -28,6 +28,8 @@ GPS-Koordinaten und Höhe werden aus einer Sidecar-Datei gelesen und haben Vorra
 
 Namen, die du Gesichtern in Adobe Bridge, Lightroom, digiKam, ACDSee oder Windows zugewiesen hast, können als [Personen](../organize/people.md)-Markierungen übernommen werden, statt sie in PhotoPrism erneut einzugeben. Das funktioniert sowohl mit eigenständigen Sidecar-Dateien als auch mit XMP-Daten im Original und muss zuvor über [*Gesichter aus XMP importieren*](../settings/advanced.md#gesichter-aus-xmp-importieren) aktiviert werden.
 
+Wenn du Gesichtsbereiche aus Microsoft-Programmen wie der Windows Fotogalerie mit einer Version vor dem [23. Dezember 2026](https://docs.photoprism.app/release-notes/#december-23-2026) übernommen hast, können sie auf gedrehten Fotos an der falschen Stelle liegen. Um sie zu korrigieren, [aktualisiere den Index vollständig](originals.md#index-vollstandig-aktualisieren) oder führe `photoprism faces index` [in einem Terminal](https://docs.photoprism.app/getting-started/docker-compose/#command-line-interface) aus, da unveränderte Dateien sonst übersprungen werden.
+
 #### :material-tag-multiple: Bildinhalt ####
 
 Die Begriffe aus der Liste `dc:subject` einer Sidecar-Datei – in Adobe-Anwendungen das Feld "Keywords" – füllen das Feld *Bildinhalt*, wobei mehrteilige Begriffe so erhalten bleiben, wie sie geschrieben wurden. Sie bleiben durchsuchbar und werden mit deinen vorhandenen [Kategorien](../organize/labels.md) abgeglichen.

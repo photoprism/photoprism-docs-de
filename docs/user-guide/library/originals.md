@@ -30,6 +30,8 @@ Wenn die Option "Index vollständig aktualisieren" gewählt ist, werden alle Dat
 
 Wir empfehlen, den Index nach größeren Updates vollständig zu aktualisieren, um neue Suchfilter und Sortieroptionen nutzen zu können. Lies dazu die [Anmerkungen zu den einzelnen Releases](https://docs.photoprism.app/release-notes/), um zu sehen, was sich geändert hat und ob dich das betrifft, etwa wegen der bei dir vorhandenen Dateitypen oder weil neue Suchfunktionen hinzugekommen sind. Wenn du auf Probleme stößt, die du anders nicht lösen kannst, versuche es bitte ebenfalls zuerst mit einer vollständigen Aktualisierung, bevor du einen Fehler meldest.
 
+Nach dem Update auf unser [Release vom 23. Dezember 2026](https://docs.photoprism.app/release-notes/#december-23-2026) ist das zum Beispiel nötig, wenn Fotos von Google-Pixel-Geräten als animierte Bilder indexiert wurden oder [aus Microsoft-Programmen übernommene Gesichter](metadata.md#gesichtsbereiche) an der falschen Stelle markiert sind. Um Zeit zu sparen, kannst du nur den Ordner mit diesen Bildern auswählen.
+
 !!! tldr ""
     Manuell eingegebene Informationen wie Kategorien, Personen, Titel oder Bildunterschriften werden bei der Indexierung nicht verändert, selbst wenn du den Index vollständig aktualisierst.
 
@@ -48,7 +50,7 @@ Du kannst die Sicherheitsverzögerung über die Konfigurationsoption [PHOTOPRISM
 
 ## Schwellwert freier Speicherplatz ##
 
-Damit sich das *storage*-Volume nicht vollständig füllt – was den Betrieb unterbrechen und zu Fehlern oder Datenverlust führen kann – kann PhotoPrism das Indexieren, [Importieren](import.md) und [Hochladen](upload.md) pausieren, sobald der freie Speicherplatz unter einen konfigurierten Schwellwert fällt. Dieselbe Prüfung gilt auch für Uploads per [WebDAV](../sync/webdav.md), ZIP-Downloads, Profilbilder, das Erstellen von Vorschaubildern und das Transkodieren von Videos.
+Damit sich das *storage*-Volume nicht vollständig füllt – was den Betrieb unterbrechen und zu Fehlern oder Datenverlust führen kann – kann PhotoPrism das Indexieren, [Importieren](import.md) und [Hochladen](upload.md) pausieren, sobald der freie Speicherplatz unter einen konfigurierten Schwellwert fällt. Dieselbe Prüfung gilt auch für Uploads per [WebDAV](../sync/webdav.md), ZIP-Downloads, Profilbilder, das Transkodieren von Videos, [Datenbank-Backups](../backups/index.md) und das Erstellen von Vorschaubildern, auch wenn diese erst beim Betrachten erzeugt werden.
 
 Diese Prüfung ist **standardmäßig deaktiviert**, da die zugrundeliegende Abfrage auf manchen Dateisystemen den freien Speicherplatz nicht zuverlässig ermitteln kann – zum Beispiel bei Netzwerkfreigaben, FUSE-Schichten und Container-Overlays – wo ein falsch gemeldeter niedriger Wert Schreibvorgänge fälschlich blockieren würde. Ein [mit `PHOTOPRISM_FILES_QUOTA` konfiguriertes Speicherlimit](https://docs.photoprism.app/getting-started/config-options/#storage) wird davon unabhängig weiterhin durchgesetzt.
 

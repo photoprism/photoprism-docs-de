@@ -27,6 +27,24 @@ Lass das `-f`-Flag weg, um das Überschreiben eines bestehenden Index zu verhind
 docker compose exec photoprism photoprism restore -i [filename]
 ```
 
+### Komprimierte Backups
+
+Backups früherer Tage werden [automatisch komprimiert](index.md) und können wie alle anderen wiederhergestellt werden. Wenn du ein bestimmtes davon wiederherstellen möchtest, gib den vollständigen Namen einschließlich `.gz` an:
+
+```
+docker compose exec photoprism photoprism restore -i -f /photoprism/storage/backup/mysql/[YYYY-MM-DD_hhmmss].sql.gz
+```
+
+Versionen vor dem [23. Dezember 2026](https://docs.photoprism.app/release-notes/#december-23-2026) können keine komprimierten Backups wiederherstellen. Falls du zu einer älteren Version zurückkehren musst, entpacke das Backup zuerst und stelle dann die `.sql`-Datei wieder her. Mit `-k` bleibt die komprimierte Datei erhalten:
+
+```
+docker compose exec photoprism gunzip -k /photoprism/storage/backup/mysql/[YYYY-MM-DD_hhmmss].sql.gz
+```
+
+Das Unterverzeichnis heißt `mysql` für MariaDB und `sqlite3` für SQLite. Wenn du für *storage* ein Docker-Volume verwendest, kann der Backup-Ordner auch `backups` statt `backup` heißen. Mit `photoprism show config` kannst du dir den aktuellen `backup-database-path` anzeigen lassen.
+
+### Was wiederhergestellt wird
+
 Wenn die Datenbank wiederhergestellt wird, werden auch alle Benutzerkonten und Passwörter wiederhergestellt. Wenn du dein Passwort geändert hast, musst du dich also mit dem alten Passwort anmelden.
 
 !!! tldr ""

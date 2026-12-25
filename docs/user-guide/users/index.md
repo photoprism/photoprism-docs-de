@@ -41,4 +41,4 @@ Um Sitzungsdetails anzuzeigen, klicke auf :material-magnify:.
 Um eine Sitzung zu löschen klicke :material-delete:.
 
 !!! info ""
-    Wenn sich das Passwort oder die Berechtigungsstufe eines Benutzers ändert, macht PhotoPrism dessen andere aktive Sitzungen ungültig, um das Konto zu schützen.
+    Wenn sich das Passwort oder eine Zugriffseinstellung eines Kontos ändert, z.B. die Rolle, beendet PhotoPrism dessen andere Anmeldesitzungen und trennt verbundene Apps. [App-Passwörter](client-credentials.md#app-passworter) und [Access-Token](client-credentials.md#access-token) bleiben gültig und können separat gelöscht werden.

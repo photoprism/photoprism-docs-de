@@ -25,7 +25,7 @@ Einträge, die **allen** ausgewählten Bildern zugewiesen sind, werden zuerst au
 - Klicke einen teilweise zugewiesenen Kategorie- oder Album-Chip **einmal**, um ihn **allen** ausgewählten Bildern zuzuweisen.
 - Klicke denselben Chip **erneut**, um die Kategorie oder das Album bei **allen** ausgewählten Bildern zu entfernen.
 
-Zusätzliche Kategorien oder Alben kannst du über das Eingabefeld hinzufügen:
+Das Feld *Alben* wird nur Konten angezeigt, die Alben ändern dürfen. Zusätzliche Kategorien oder Alben kannst du über das Eingabefeld hinzufügen:
 
 - Beginne zu tippen, um in vorhandenen Kategorien und Alben zu suchen.
 - Existiert der eingegebene Name noch nicht, wird automatisch eine neue Kategorie oder ein neues Album angelegt.

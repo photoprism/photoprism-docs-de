@@ -45,7 +45,7 @@ Wenn diese Option deaktiviert ist, können keine Dateien über [*Upload*](../lib
 Diese Einstellung kann hilfreich sein, wenn du anderen Personen Zugriff auf dein PhotoPrism gibst, diese aber keine Dateien hochladen dürfen.
 
 #### :material-download: Download ####
-Wenn diese Option deaktiviert ist, werden die normalen *Download*-Aktionen ausgeblendet. Für die separate Funktion [*Exportieren*](../organize/export.md) gibt es einen eigenen Schalter. Bitte beachte, dass es trotzdem möglich sein kann, bereits angezeigte Inhalte mit den integrierten Browserfunktionen zu speichern.
+Wenn diese Option deaktiviert ist, werden die normalen *Download*-Aktionen ausgeblendet, und Originaldateien können in der Weboberfläche nicht mehr heruntergeladen werden. Für die separate Funktion [*Exportieren*](../organize/export.md) gibt es einen eigenen Schalter: Solange sie aktiviert ist, können Konten mit der entsprechenden Berechtigung weiterhin einzelne Dateien herunterladen. Bitte beachte, dass es trotzdem möglich sein kann, bereits angezeigte Inhalte mit den integrierten Browserfunktionen zu speichern.
 
 Welche Dateien in einen Download aufgenommen werden und ob komplette Sammlungen als ZIP-Archiv heruntergeladen werden können, legst du in den Tabs [*Sammlungen*](collections.md) und [*Inhalte*](library.md#download) fest.
 
@@ -62,7 +62,7 @@ Wenn diese Option deaktiviert ist, können keine Fotodetails bearbeitet werden.
 Wenn diese Option deaktiviert ist, ist die Batch-Bearbeitung von Fotodetails nicht möglich.
 
 #### :material-share-variant: Teilen ####
-Wenn diese Option deaktiviert ist, können Nutzer keine Freigabe-Links erstellen und keine Inhalte mit verbundenen Diensten teilen.
+Wenn diese Option deaktiviert ist, können Nutzer keine Freigabe-Links erstellen und keine Inhalte mit verbundenen Diensten teilen. Vorhandene Freigabe-Links lassen sich nicht öffnen. Sie bleiben aber erhalten und funktionieren wieder, sobald du *Teilen* aktivierst.
 
 #### :material-sync: Dienste ####
 Erlaubt das Einrichten und Verwenden verbundener [Apps und Dienste](./sync.md) für Remote-Uploads und Synchronisierung.

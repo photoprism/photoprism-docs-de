@@ -8,7 +8,11 @@ Ein Backup von PhotoPrism sollte mindestens die Dateien in [deinem *originals* O
 
 ## Automatische Backups
 
-Standardmäßig erstellt PhotoPrism ab Version [PhotoPrism 240523-923ee0cf7](https://docs.photoprism.app/release-notes/#may-23-2024) automatisch tägliche Datenbanksicherungen für dich. Aufbewahrt werden die 7 neuesten Backups, das jeweils neueste Backup der letzten 7 Tage mit Backups und alle Backups des aktuellsten Tages. Backups früherer Tage werden komprimiert. Der Zeitplan, die Art der Backups und die Anzahl der aufzubewahrenden Backups können in der [Konfiguration geändert werden](https://docs.photoprism.app/getting-started/config-options/#backup).
+Standardmäßig erstellt PhotoPrism ab Version [PhotoPrism 240523-923ee0cf7](https://docs.photoprism.app/release-notes/#may-23-2024) automatisch tägliche Datenbanksicherungen für dich. Aufbewahrt werden die 7 neuesten Backups, das jeweils neueste Backup der letzten 7 Tage mit Backups und alle Backups des aktuellsten Tages. Backups früherer Tage werden zu `.sql.gz`-Dateien komprimiert. Der Zeitplan, die Art der Backups und die Anzahl der aufzubewahrenden Backups können in der [Konfiguration geändert werden](https://docs.photoprism.app/getting-started/config-options/#backup).
+
+Wenn du mehrere Backups pro Tag erstellst, gilt `PHOTOPRISM_BACKUP_RETAIN` für alle, auch für manuell erstellte. Bei einem Wert von `14` und zwei Backups pro Tag bleiben zum Beispiel beide Backups der letzten 7 Tage erhalten sowie das jeweils neueste Backup der 7 Tage davor. Tage ohne Backups zählen nicht mit.
+
+Fällt der freie Speicherplatz unter den mit `PHOTOPRISM_STORAGE_FREE` [konfigurierten Schwellwert](../library/originals.md#schwellwert-freier-speicherplatz), werden geplante Backups übersprungen und der Backup-Befehl meldet einen Fehler. Ein mit `PHOTOPRISM_FILES_QUOTA` festgelegtes Speicherlimit wirkt sich nicht auf Backups aus.
 
 Wir empfehlen, dass du manuell eine vollständige Sicherung aller Dateien erstellst, einschließlich deiner Konfiguration und Indexdatenbank, bevor du eine [Servermigration](#mariadb-server-migration) startest oder andere größere Änderungen vornimmst.
 

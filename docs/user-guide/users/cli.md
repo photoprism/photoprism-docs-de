@@ -29,6 +29,8 @@ Wenn für [ein solches Konto](https://docs.photoprism.app/getting-started/advanc
 photoprism passwd --rm [username]
 ```
 
+Wenn du ein Passwort änderst oder entfernst, werden die Anmeldesitzungen des Kontos beendet und verbundene Apps getrennt. [App-Passwörter](client-credentials.md#app-passworter) und [Access-Token](client-credentials.md#access-token) bleiben gültig.
+
 ## Benutzerkonten verwalten
 
 Alternativ zur [Web-Benutzeroberfläche](index.md) kannst du Benutzerkonten auch verwalten, indem du die folgenden Befehle [in einem Terminal](https://docs.photoprism.app/getting-started/docker-compose/#command-line-interface) ausführst:
