@@ -29,7 +29,7 @@ Wenn für [ein solches Konto](https://docs.photoprism.app/getting-started/advanc
 photoprism passwd --rm [username]
 ```
 
-Wenn du ein Passwort änderst oder entfernst, werden die Anmeldesitzungen des Kontos beendet und verbundene Apps getrennt. [App-Passwörter](client-credentials.md#app-passworter) und [Access-Token](client-credentials.md#access-token) bleiben gültig.
+Wenn du ein Passwort änderst oder entfernst, werden die Anmeldesitzungen des Kontos beendet und verbundene Apps getrennt. [App-Passwörter](client-credentials.md#app-passworter) und [Access-Token](client-credentials.md#access-token) bleiben gültig. Verwendest du den obigen Befehl, übernimmt eine laufende Instanz die Änderung, sobald ihr Sitzungs-Cache abgelaufen ist, standardmäßig nach höchstens 15 Minuten.
 
 ## Benutzerkonten verwalten
 
