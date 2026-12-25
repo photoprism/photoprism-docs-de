@@ -4,6 +4,8 @@ Geheime Links ermöglichen es, [manuell erstellte Alben](../organize/albums.md) 
 
 Wenn du ein Album teilst, sind als privat markierte Bilder für andere nicht sichtbar. Nicht private Bilder können angesehen und heruntergeladen, aber ihre Metadaten nicht geändert werden.
 
+Das Albumcover wird zusammen mit dem Album geteilt. Wenn du das Cover [selbst ausgewählt](../organize/albums.md#cover-andern) hast, bleibt es für alle mit Zugriff auf das Album sichtbar, bis du ein anderes auswählst, auch wenn du das Bild als privat markierst.
+
 ![Screenshot](img/link-card-2503-german.jpg){ class="shadow" }
 
 !!! info ""

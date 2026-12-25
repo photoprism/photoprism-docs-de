@@ -17,6 +17,8 @@ Mit der Standardeinstellung werden alle Bilder, die als privat markiert sind, in
 
 Private Fotos werden im Beeich *Privat*, in nutzergenerierten Alben und im Dateibrowser angezeigt.
 
+Wenn du ein Bild als privat markierst, ändert das keine Albumcover, die du [selbst ausgewählt](albums.md#cover-andern) hast. Soll ein privates Bild nicht mehr als Cover angezeigt werden, auch nicht in geteilten Alben, wähle ein anderes aus.
+
 !!! info ""
      Wenn du möchtest, dass private Bilder überall erscheinen, kannst du das in den  [Einstellungen](../settings/general.md) konfigurieren.
 

@@ -69,6 +69,9 @@ Um ein Titelbild für ein Album festzulegen:
 
 Dadurch wird das ausgewählte Foto als Titelbild für das Album festgelegt.
 
+!!! info "Private Bilder"
+    Ein selbst ausgewähltes Cover bleibt erhalten, bis du ein anderes auswählst, auch wenn das Bild später als [privat](private.md) markiert, archiviert oder aus dem Album entfernt wird. Es ist auch für Personen sichtbar, mit denen du [das Album teilst](../share/index.md).
+
 ### Album löschen ###
 
 === "Kontext-Menü"
