@@ -45,7 +45,7 @@ Wenn diese Option deaktiviert ist, können keine Dateien über [*Upload*](../lib
 Diese Einstellung kann hilfreich sein, wenn du anderen Personen Zugriff auf dein PhotoPrism gibst, diese aber keine Dateien hochladen dürfen.
 
 #### :material-download: Download ####
-Wenn diese Option deaktiviert ist, werden die normalen *Download*-Aktionen ausgeblendet, und Originaldateien können in der Weboberfläche nicht mehr heruntergeladen werden. Für die separate Funktion [*Exportieren*](../organize/export.md) gibt es einen eigenen Schalter: Solange sie aktiviert ist, können Konten mit der entsprechenden Berechtigung weiterhin einzelne Dateien herunterladen. Bitte beachte, dass es trotzdem möglich sein kann, bereits angezeigte Inhalte mit den integrierten Browserfunktionen zu speichern.
+Wenn diese Option deaktiviert ist, werden die normalen *Download*-Aktionen ausgeblendet, und Originaldateien können nicht mehr heruntergeladen werden, auch nicht über Apps und andere API-Clients. Für die separate Funktion [*Exportieren*](../organize/export.md) gibt es einen eigenen Schalter: Solange sie aktiviert ist, können Konten mit der entsprechenden Berechtigung weiterhin einzelne Dateien herunterladen. Bitte beachte, dass es trotzdem möglich sein kann, bereits angezeigte Inhalte mit den integrierten Browserfunktionen zu speichern.
 
 Welche Dateien in einen Download aufgenommen werden und ob komplette Sammlungen als ZIP-Archiv heruntergeladen werden können, legst du in den Tabs [*Sammlungen*](collections.md) und [*Inhalte*](library.md#download) fest.
 
