@@ -157,5 +157,8 @@ Folgende Befehle können verwendet werden, um Access Token für die Authentifizi
 
 Um anderen Anwendungen und Diensten eingeschränkten API-Zugang zu gewähren, kannst du mit dem Befehl `photoprism clients add` [OAuth2-Client-Zugangsdaten](client-credentials.md#client-zugangsdaten) für sie generieren. Den Befehl `photoprism auth add` kannst du verwenden, um [Access-Token](client-credentials.md#access-token) mit [eingeschränkter Berechtigung](client-credentials.md#berechtigungen) und einer begrenzten Lebensdauer zu generieren.
 
+!!! note ""
+    Änderungen über die Befehlszeile, zum Beispiel das Entfernen eines Benutzers oder App-Passworts, übernimmt eine laufende Instanz erst, wenn ihr Sitzungs-Cache abgelaufen ist, standardmäßig nach höchstens 15 Minuten ([`PHOTOPRISM_SESSION_CACHE`](https://docs.photoprism.app/getting-started/config-options/#authentication)). Um den Zugriff sofort zu entziehen, verwende die Web-Benutzeroberfläche, sofern verfügbar, oder starte die Instanz neu.
+
 !!! tldr ""
     Wenn beim Login Probleme auftreten, z. B. nach einem Upgrade von einer [früheren Version](https://docs.photoprism.app/release-notes/) oder [Entwicklungsversion](https://docs.photoprism.app/getting-started/updates/#development-preview), empfehlen wir, den Befehl `photoprism auth reset --yes` [in einem Terminal](https://docs.photoprism.app/getting-started/docker-compose/#command-line-interface) auszuführen, um die Tabelle `auth_sessions` auf einen sauberen Zustand zurückzusetzen und eine Neuanmeldung aller Benutzer zu erzwingen. Beachte, dass dadurch auch alle Client Access Token und alle [App-Passwörter](2fa.md#schritt-3-app-passworter) gelöscht werden, die Benutzer/innen möglicherweise erstellt haben.
