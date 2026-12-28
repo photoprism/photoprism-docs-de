@@ -1,10 +1,11 @@
-# Native Mobile Apps für iOS und Android
+# Native Apps für Mobilgeräte und Fernseher
 
 Zusätzlich zu unserer plattformunabhängigen [Progressive Web App (PWA)](../pwa.md) werden die folgenden nativen Apps von anderen Unternehmen und einzelnen Entwicklern gepflegt:
 
 | Name                                              | Plattform    | Entwickler                                              | Lizenz                                                           | Download                                                                                                             |
 |---------------------------------------------------|--------------|---------------------------------------------------------|------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
 | [Gallery for PhotoPrism](#gallery-for-photoprism) | Android      | [Oleg Koretsky](https://github.com/Radiokot)            | [GPL 3.0](https://github.com/Radiokot/photoprism-android-client) | [Google Play](https://link.photoprism.app/gallery-app), [F-Droid](https://link.photoprism.app/gallery-fdroid)        |
+| [KodiPrism](#kodiprism)                           | Kodi         | [Michele Spinolo](https://github.com/mik12358)          | [GPL 3.0](https://github.com/mik12358/kodiprism)                 | [GitHub](https://github.com/mik12358/kodiprism/releases/latest)                                                      |
 | [PhotoSync](#photosync)                           | iOS, Android | [touchbyte GmbH](https://link.photoprism.app/photosync) | Proprietär                                                       | [App Store](https://link.photoprism.app/photosync-ios), [Google Play](https://link.photoprism.app/photosync-android) |
 | [Stream](#stream)                                 | iOS          | [Yu Yang](https://link.photoprism.app/stream-app)       | Proprietär                                                       | [App Store](https://link.photoprism.app/stream-ios)                                                                  |
 
@@ -18,6 +19,10 @@ Mit dieser [Android-App](https://github.com/Radiokot/photoprism-android-client) 
     <a href="https://link.photoprism.app/gallery-app"><img src="https://dl.photoprism.app/img/badges/badge_playstore.svg" alt="Google Play Store" width="135"></a>
     <a href="https://link.photoprism.app/gallery-fdroid"><img src="https://dl.photoprism.app/img/badges/badge_fdroid.svg" alt="Get it on F-Droid" width="135"></a>
 </div>
+
+## KodiPrism
+
+[KodiPrism](https://mik12358.github.io/kodiprism/) ist ein Add-on für das Mediacenter [Kodi](https://kodi.tv/), mit dem du deine Alben, Fotos und Videos auf einem Fernseher durchstöbern und als Diashow ansehen kannst. Es benötigt Kodi 21 und kann aus einer ZIP-Datei installiert werden. Wir empfehlen, dafür ein [App-Passwort](../settings/account.md#apps-und-gerate) zu erstellen, anstatt dein Konto-Passwort zu verwenden. [Mehr erfahren ›](https://mik12358.github.io/kodiprism/)
 
 ## PhotoSync
 
