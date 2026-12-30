@@ -64,6 +64,7 @@ Die Unterbefehle `add` und `mod` unterstützen diese Flags, um Kontoeigenschafte
 | `--no-login`, `-l`                   | disable login on the web interface                           |
 | `--webdav`, `-w`                     | allow to sync files via WebDAV                               |
 | `--disable-2fa`                      | deactivate two-factor authentication                         |
+| `--username USERNAME`                | change the login USERNAME (`users mod` only)                 |
 | `--upload-path value`, `-u value`    | upload files to this subfolder in Plus and Pro               |
 | `--attr ATTRIBUTES`, `-a ATTRIBUTES` | set custom user attributes in Pro                            |
 | `--base-path value`, `-d value`      | restrict search to this originals folder in Pro              |
@@ -85,6 +86,17 @@ Wenn du mit dem `-p` Flag kein initiales Passwort angibst, wirst du aufgefordert
 
 !!! example ""
     Unter [Rollen und Berechtigungen](roles.md) findest du die Kontorollen, die du mit `--role` setzen kannst, und welche davon in deiner Edition verfügbar sind.
+
+### Gelöschtes Konto wiederherstellen
+
+Beim Löschen wird ein Konto deaktiviert, aber nicht endgültig entfernt. Wenn du es wiederherstellst, ist dasselbe Konto wieder verfügbar, einschließlich seiner Profilangaben, zum Beispiel *Info* und *Ort*, seiner persönlichen Einstellungen und der Zwei-Faktor-Authentifizierung. Auch das Passwort bleibt erhalten, sofern du mit dem Flag `-p` kein neues setzt. Eine Ausnahme sind Konten, die sich mit [OpenID Connect](https://docs.photoprism.app/getting-started/advanced/openid-connect/) anmelden: Bei ihnen wird ein lokales Passwort entfernt. Geändert werden nur die Werte, die du beim Wiederherstellen angibst.
+
+Ein Konto sollte deshalb nur für dieselbe Person wiederhergestellt werden. Um ein Konto für jemand anderen zu erstellen, wähle einen anderen *Benutzernamen*. Wenn du den Namen wiederverwenden möchtest, benenne das alte Konto um, bevor du es löschst:
+
+```bash
+photoprism users mod --username bob-old bob
+photoprism users rm bob-old
+```
 
 ### Kontodetails anzeigen
 

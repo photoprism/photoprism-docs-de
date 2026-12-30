@@ -6,6 +6,8 @@ Wenn du ein Album teilst, sind als privat markierte Bilder für andere nicht sic
 
 Das Albumcover wird zusammen mit dem Album geteilt. Wenn du das Cover [selbst ausgewählt](../organize/albums.md#cover-andern) hast, bleibt es für alle mit Zugriff auf das Album sichtbar, bis du ein anderes auswählst, auch wenn du das Bild als privat markierst.
 
+Links gehören zu den geteilten Inhalten, nicht zu dem Konto, mit dem sie erstellt wurden: Sie funktionieren, bis sie ablaufen oder gelöscht werden, unabhängig davon, was mit diesem Konto geschieht.
+
 ![Screenshot](img/link-card-2503-german.jpg){ class="shadow" }
 
 !!! info ""
