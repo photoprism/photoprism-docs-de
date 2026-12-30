@@ -42,7 +42,7 @@ Alternativ zur [Web-Benutzeroberfläche](index.md) kannst du Benutzerkonten auch
 | `photoprism users add [options] [username]` | Adds a new user account                      |
 | `photoprism users show [username]`          | Displays user account information            |
 | `photoprism users mod [options] [username]` | Modifies an existing user account            |
-| `photoprism users rm [username]`            | Removes a user account                       |
+| `photoprism users rm [username]`            | Deletes a user account (can be restored)     |
 | `photoprism users reset --yes`              | Removes all accounts and resets the database |
 
 !!! tldr ""
@@ -88,7 +88,7 @@ Wenn du mit dem `-p` Flag kein initiales Passwort angibst, wirst du aufgefordert
 
 ### Gelöschtes Konto wiederherstellen
 
-Beim Löschen wird ein Konto deaktiviert, aber nicht endgültig entfernt. Wenn du es wiederherstellst, ist dasselbe Konto wieder verfügbar, einschließlich seiner Profilangaben, zum Beispiel *Info* und *Ort*, seiner persönlichen Einstellungen und der Zwei-Faktor-Authentifizierung. Auch das Passwort bleibt erhalten, sofern du mit dem Flag `-p` kein neues setzt. Eine Ausnahme sind Konten, die sich mit [OpenID Connect](https://docs.photoprism.app/getting-started/advanced/openid-connect/) anmelden: Bei ihnen wird ein lokales Passwort entfernt. Geändert werden nur die Werte, die du beim Wiederherstellen angibst.
+Beim Löschen wird ein Konto deaktiviert, aber [absichtlich nicht endgültig entfernt](index.md#benutzer-loschen). Wenn du es wiederherstellst, ist dasselbe Konto wieder verfügbar, einschließlich seiner Profilangaben, zum Beispiel *Info* und *Ort*, seiner persönlichen Einstellungen und der Zwei-Faktor-Authentifizierung. Auch das Passwort bleibt erhalten, sofern du mit dem Flag `-p` kein neues setzt. Eine Ausnahme sind Konten, die sich mit [OpenID Connect](https://docs.photoprism.app/getting-started/advanced/openid-connect/) anmelden: Bei ihnen wird ein lokales Passwort entfernt. Mit dem Befehl werden nur die Werte geändert, die du angibst. Fügst du den Benutzer stattdessen über die [Web-Benutzeroberfläche](index.md#benutzer-loschen) erneut hinzu, ersetzen alle Angaben im Formular die bisherigen.
 
 Ein Konto sollte deshalb nur für dieselbe Person wiederhergestellt werden. Um ein Konto für jemand anderen zu erstellen, wähle einen anderen *Benutzernamen*.
 

@@ -31,9 +31,9 @@ Super-Admins können das Passwort eines Nutzers zurücksetzen, während normale 
 
 ![Screenshot](img/users-delete-2503-german.jpg){ class="shadow" }
 
-Wenn du einen Benutzer löschst, wird das Konto auf allen Geräten abgemeldet, einschließlich seiner App-Passwörter, und deaktiviert. Der Kontodatensatz bleibt absichtlich erhalten, da Bilder, Alben und Links weiterhin darauf verweisen können und damit das Konto wiederhergestellt werden kann. Vom Benutzer hochgeladene Bilder werden nicht gelöscht. [Links](../share/index.md), die der Benutzer erstellt hat, funktionieren weiterhin, bis sie ablaufen oder gelöscht werden.
+Wenn du einen Benutzer löschst, wird das Konto auf allen Geräten abgemeldet, einschließlich seiner App-Passwörter, und deaktiviert. Der Kontodatensatz bleibt absichtlich erhalten, damit Änderungen nachvollziehbar bleiben und weil Bilder, Alben, Links und Protokolle weiterhin darauf verweisen können. Außerdem verhindert er, dass Benutzer, deren Konto von einem Admin gelöscht wurde, durch erneutes Registrieren wieder Zugriff erhalten, zum Beispiel mit [OpenID Connect](https://docs.photoprism.app/getting-started/advanced/openid-connect/#deleting-accounts), und ermöglicht es Admins, das Konto [wiederherzustellen](cli.md#geloschtes-konto-wiederherstellen). Vom Benutzer hochgeladene Bilder werden nicht gelöscht. [Links](../share/index.md), die der Benutzer erstellt hat, funktionieren weiterhin, bis sie ablaufen oder gelöscht werden.
 
-Wenn du einen Benutzer mit dem *Benutzernamen* eines gelöschten Kontos hinzufügst, wird dieses Konto [wiederhergestellt](cli.md#geloschtes-konto-wiederherstellen), einschließlich Profil und Einstellungen. Wähle für eine andere Person stattdessen einen anderen *Benutzernamen*.
+Wenn du einen Benutzer mit dem *Benutzernamen* eines gelöschten Kontos hinzufügst, wird dieses Konto ohne Rückfrage wiederhergestellt, einschließlich Profil und persönlicher Einstellungen. Die Angaben, die du dabei machst, zum Beispiel Rolle und Authentifizierung, ersetzen die bisherigen. Wähle für eine andere Person stattdessen einen anderen *Benutzernamen*.
 
 ## Sitzungen verwalten
 
