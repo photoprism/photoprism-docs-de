@@ -131,3 +131,22 @@ Wenn der Zugriff verweigert wird, obwohl die Anmeldedaten korrekt sind, überpr�
      - [ ] Es gibt ein [allgemeines Authentifizierungsproblem](https://docs.photoprism.app/getting-started/troubleshooting/#cannot-log-in)
      - [ ] Deine Instanz oder dein Reverse Proxy verwendet ein ungültiges HTTPS-Zertifikat
      - [ ] Du versuchst, dich mit dem falschen Netzwerk oder Server zu verbinden
+
+=== "Linux"
+
+     1. Öffne deinen Dateimanager, zum Beispiel **Dateien** (GNOME), **Nemo** (Linux Mint) oder **Dolphin** (KDE)
+     2. Drücke Strg+L, um eine Adresse eingeben zu können
+     3. Trage die URL wie oben beschrieben ein, aber ersetze `https://` in Dateien und Nemo durch `davs://` oder in Dolphin durch `webdavs://`, zum Beispiel `davs://admin@example.com/originals/`
+     4. Drücke die Eingabetaste und gib dann dein Passwort ein
+
+    Ersetze bei lokalen Instanzen *ohne HTTPS* stattdessen `http://` durch `dav://` oder `webdav://`.
+
+    !!! note ""
+        Wenn Uploads mit **Dolphin** fehlschlagen oder Dateien unvollständig sind, ist deine KDE-Version möglicherweise von einem [bekannten Problem](https://bugs.kde.org/show_bug.cgi?id=524938) betroffen, zum Beispiel KDE Frameworks 6.24. In unseren Tests funktionieren Uploads mit Version 6.33. Falls du noch nicht aktualisieren kannst, empfehlen wir einen anderen Dateimanager oder den [Web-Upload](../library/upload.md). Bitte prüfe auch, ob sich in deinem *Originals*-Ordner unvollständige Dateien befinden.
+
+    Wenn du dich mit dieser Anleitung nicht über WebDAV verbinden kannst:
+
+    - [ ] Du hast nicht genügend Benutzerrechte (versuche es als Admin)
+    - [ ] Es gibt ein [allgemeines Authentifizierungsproblem](https://docs.photoprism.app/getting-started/troubleshooting/#cannot-log-in)
+    - [ ] Deine Instanz oder dein Reverse Proxy verwendet ein ungültiges HTTPS-Zertifikat
+    - [ ] Du versuchst, dich mit dem falschen Netzwerk oder Server zu verbinden
